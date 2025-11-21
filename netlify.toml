@@ -1,0 +1,60 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[dev]
+  command = "npm run dev"
+  port = 8888
+  targetPort = 3000
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+[build.environment]
+  NODE_VERSION = "18"
+  NEXT_TELEMETRY_DISABLED = "1"
+
+[[redirects]]
+  from = "/services.html"
+  to = "/guides"
+  status = 301
+
+[[redirects]]
+  from = "/gallery.html"
+  to = "/#hit-list"
+  status = 301
+
+[[redirects]]
+  from = "/for-sale.html"
+  to = "/brands"
+  status = 301
+
+[[redirects]]
+  from = "/testimonials.html"
+  to = "/#reviews"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/#newsletter"
+  status = 301
+
+[[redirects]]
+  from = "/clock-restoration"
+  to = "/vintage/heritage-of-clock-restoration"
+  status = 301
+
+[[redirects]]
+  from = "/watch-restoration"
+  to = "/vintage/guide-to-watch-restoration"
+  status = 301
+
+[[redirects]]
+  from = "/case-restoration"
+  to = "/vintage/case-restoration-basics"
+  status = 301
+
+[[redirects]]
+  from = "/dial-restoration"
+  to = "/vintage/dial-restoration-basics"
+  status = 301
